@@ -6,7 +6,7 @@ plugins {
 android {
     namespace = "com.toaster.lite"
     compileSdk {
-        version = release(36) {
+        version = release(37) {
             minorApiLevel = 1
         }
     }
@@ -40,7 +40,7 @@ afterEvaluate {
             register<MavenPublication>("release") {
                 groupId = "com.github.NiravKpe"
                 artifactId = "Toaster"
-                version = "1.0"
+                version = "1.1"
 
                 from(components["release"])
             }
